@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quick access - popup</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <table id="header-table">
+            <tr>
+                <td><h2 id="header">Websites table</h2></td>
+                <td id="settings-button"><span>⚙️</span></td>
+            </tr>
+        </table>
+        <table id="websites-table"></table>
+
+        <script type="module" src="../helpers/jsonHelper.js"></script>
+        <script type="module" src="../helpers/tableHelper.js"></script>
+        <script type="module" src="../helpers/settingsHelper.js"></script>
+        <script type="module" src="../helpers/storageHelper.js"></script>
+        <script type="module" src="popup.js"></script>
+    </body>
+</html>

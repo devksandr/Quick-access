@@ -1,0 +1,37 @@
+#settings-block {
+    width: 800px;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+#header-input {
+    width: 600px;
+    height: 40px;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+#websites-textarea {
+    width: 600px;
+    height: 500px;
+    background-color: #f0f0f0;
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.invalid-input {
+    border: 5px red solid;
+}
+
+.label-block {
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.button-block {
+    width: 100px;
+    height: 40px;
+    margin: 20px;
+}

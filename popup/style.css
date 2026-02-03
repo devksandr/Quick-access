@@ -1,0 +1,30 @@
+/* Common */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+th {
+    background-color: #f4f4f4;
+}
+td {
+    background-color: #fafafa;
+}
+
+/* Settings button */
+#settings-button {
+    user-select: none;
+}
+
+#settings-button span {
+    display: inline-block;
+    transition: transform 0.5s ease, text-shadow 0.3s ease;
+}
+#settings-button:hover span {
+    transform: rotate(180deg);
+    text-shadow: 0 0 10px rgba(0, 123, 255, 0.7), 0 0 20px rgba(0, 123, 255, 0.7), 0 0 30px rgba(0, 123, 255, 0.7);
+}

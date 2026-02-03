@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../favicons/favicon32.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Quick access - Settings</title>
+</head>
+<body>
+    <div id="settings-block">
+        <h1>⚡Settings</h1>
+        <form id="settings-form">
+            <div>
+                <label for="header-input" class="label-block"><h3>Table header</h3></label>
+                <input type="text" id="header-input" name="header-input">
+            </div>
+            
+            <div>
+                <label for="websites-textarea" class="label-block"><h3>Table rows (json)</h3></label>
+                <textarea id="websites-textarea" name="websites-textarea"></textarea>
+            </div>
+            
+            <div>
+                <button name="submit-button" class="button-block" type="submit">Save</button>
+                <button name="reset-button" class="button-block"> Reset</button>
+            </div>
+        </form>
+    </div>
+
+    <script type="module" src="../helpers/jsonHelper.js"></script>
+    <script type="module" src="../helpers/tableHelper.js"></script>
+    <script type="module" src="../helpers/settingsHelper.js"></script>
+    <script type="module" src="../helpers/storageHelper.js"></script>
+    <script type="module" src="settings.js"></script>
+</body>
+</html>
